@@ -1,16 +1,25 @@
-## Hi there 👋
+# Olá, eu sou Bryan Fernandes <>
 
-<!--
-**BryanFernandes/BryanFernandes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Front-End em formação.
 
-Here are some ideas to get you started:
+Atualmente estudando:
+- HTML
+- CSS
+- JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos 
+- Portfólio pessoal
+- Landing page institucional para barbearia
+- Sistema de cálculo salarial
+
+## Formação
+- Cursando Ciência da Computação - UFRGS
+
+## Tecnologias 
+- HTML5
+- CSS3
+- JavaScript
+
+## Contato 
+- LinkedIn
+- Portfólio
