@@ -1,6 +1,6 @@
 # Olá, eu sou Bryan Fernandes <>
 
-Desenvolvedor Front-End em formação.
+Desenvolvedor web em formação.
 
 Atualmente estudando:
 - HTML
